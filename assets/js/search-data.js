@@ -16,18 +16,7 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/blog/";
           },
-        },{id: "post-a-simple-exploration-of-discrete-diffusion-distillation-for-tts",
-        
-          title: "A Simple Exploration of Discrete Diffusion Distillation for TTS",
-        
-        description: "I had a quick exploration on how autoregressive speech synthesis could leverage from block-causality applied to the latest discrete text-to-speech (TTS) models. Despite their low-confidence outputs, with only a simple distillation, it shows a trade-off point of the inference speed up to x2~3 times compared to the original without any further optimization with minimal degradation on speech quality and zero-shot capability.",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/blog/2026/bdtts/";
-          
-        },
-      },{id: "books-the-godfather",
+        },{id: "books-the-godfather",
           title: 'The Godfather',
           description: "",
           section: "Books",handler: () => {
